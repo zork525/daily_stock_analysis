@@ -22,26 +22,26 @@ _US_HYPHEN_PATTERN = re.compile(r"([A-Z]{1,5})-([A-Z]{1,2})")
 # 用户输入 -> (Yahoo Finance 符号, 中文名称)
 US_INDEX_MAPPING = {
     # 标普 500
-    'SPX': ('^GSPC', '标普500指数'),
-    '^GSPC': ('^GSPC', '标普500指数'),
-    'GSPC': ('^GSPC', '标普500指数'),
+    'SPX': ('^GSPC', 'S&P500 지수'),
+    '^GSPC': ('^GSPC', 'S&P500 지수'),
+    'GSPC': ('^GSPC', 'S&P500 지수'),
     # 道琼斯工业平均指数
-    'DJI': ('^DJI', '道琼斯工业指数'),
-    '^DJI': ('^DJI', '道琼斯工业指数'),
-    'DJIA': ('^DJI', '道琼斯工业指数'),
-    # 纳斯达克综合指数
-    'IXIC': ('^IXIC', '纳斯达克综合指数'),
-    '^IXIC': ('^IXIC', '纳斯达克综合指数'),
-    'NASDAQ': ('^IXIC', '纳斯达克综合指数'),
+    'DJI': ('^DJI', '다우존스 지수'),
+    '^DJI': ('^DJI', '다우존스 지수'),
+    'DJIA': ('^DJI', '다우존스 지수'),
+    # 나스닥 종합지수
+    'IXIC': ('^IXIC', '나스닥 종합지수'),
+    '^IXIC': ('^IXIC', '나스닥 종합지수'),
+    'NASDAQ': ('^IXIC', '나스닥 종합지수'),
     # 纳斯达克 100
-    'NDX': ('^NDX', '纳斯达克100指数'),
-    '^NDX': ('^NDX', '纳斯达克100指数'),
+    'NDX': ('^NDX', '나스닥100 지수'),
+    '^NDX': ('^NDX', '나스닥100 지수'),
     # VIX 波动率指数
-    'VIX': ('^VIX', 'VIX恐慌指数'),
-    '^VIX': ('^VIX', 'VIX恐慌指数'),
+    'VIX': ('^VIX', 'VIX 공포지수'),
+    '^VIX': ('^VIX', 'VIX 공포지수'),
     # 罗素 2000
-    'RUT': ('^RUT', '罗素2000指数'),
-    '^RUT': ('^RUT', '罗素2000指数'),
+    'RUT': ('^RUT', '러셀2000 지수'),
+    '^RUT': ('^RUT', '러셀2000 지수'),
 }
 
 
@@ -125,7 +125,7 @@ def get_us_index_yf_symbol(code: str) -> tuple:
 
     Examples:
         >>> get_us_index_yf_symbol('SPX')
-        ('^GSPC', '标普500指数')
+        ('^GSPC', 'S&P500 지수')
         >>> get_us_index_yf_symbol('AAPL')
         (None, None)
     """
